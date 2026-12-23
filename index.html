@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090806"><title>Wings to Fly 🪽</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"><style>
+:root{--gold:#e6b85d;--cream:#fff2d6}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% 42%,#38230e,#171009 42%,#090806 78%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}.glow{position:fixed;width:60vw;height:60vw;left:50%;top:42%;transform:translate(-50%,-50%);border-radius:50%;background:#bd7b22;filter:blur(110px);opacity:.13;pointer-events:none}main{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 20px;text-align:center}.eyebrow{font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:#d6b879;margin:0 0 20px}h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,7vw,76px);line-height:.98;margin:0;text-shadow:0 4px 40px #000}h1 span{color:var(--gold);font-style:italic}.sub{color:#c5b69a;font-size:13px;letter-spacing:.12em;margin:16px 0 0}.garden-wrap{width:min(88vw,520px);height:min(72vw,400px);min-height:270px;margin:12px auto -2px;filter:drop-shadow(0 22px 30px #000b);animation:float 5s ease-in-out infinite}.garden{width:100%;height:100%;overflow:visible}.growing-flower{transform-box:fill-box;transform-origin:50% 100%;animation:bloom 1.8s var(--delay) both,sway 4.8s ease-in-out 1.8s infinite}@keyframes bloom{from{opacity:0;transform:scale(.08)}to{opacity:1}}.petal{fill:url(#petal);stroke:#8c5418;stroke-width:1}.center{fill:url(#seed);stroke:#5b3514;stroke-width:2}.leaf{fill:url(#leaf);stroke:#23391d;stroke-width:1.4}.stem{fill:none;stroke:#536b32;stroke-width:5;stroke-linecap:round}.paper{fill:url(#paper);stroke:#b99b6d;stroke-width:1.5}.paper-line{fill:none;stroke:#9e8159;stroke-width:1;opacity:.5}.quote{font-family:'Cormorant Garamond',serif;font-size:clamp(29px,5.4vw,50px);line-height:1.12;max-width:740px;margin:0;color:#fff5df}.quote em{color:var(--gold)}.note{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b8a27c;margin:20px 0 0}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}button{font:500 11px 'DM Sans',sans-serif;letter-spacing:.13em;text-transform:uppercase;border:1px solid #b58b4d;background:#d7aa58;color:#1a1006;border-radius:999px;padding:14px 23px;cursor:pointer;transition:.25s}button:hover{transform:translateY(-2px);background:#f0c978}.secondary{background:transparent;color:#f0d8ad;border-color:#70552f}.response{min-height:25px;margin-top:16px;color:#f2cf8c;font:24px 'Cormorant Garamond',serif;opacity:0;transition:.35s}.response.show{opacity:1}footer{position:relative;text-align:center;padding:0 15px 22px;color:#b79a6c;font-size:11px;letter-spacing:.18em;text-transform:none}.music-btn{position:fixed;right:16px;top:16px;z-index:5;padding:11px 15px;background:#21180d;color:#f4d9a5;border:1px solid #8f6c38;backdrop-filter:blur(8px);font-size:10px}.fall{position:fixed;top:-25px;z-index:3;pointer-events:none;color:#d99b3e;opacity:0;animation:fall linear forwards}@keyframes float{50%{transform:translateY(-11px)}}@keyframes sway{50%{transform:rotate(1.5deg)}}@keyframes fall{10%{opacity:.8}100%{transform:translate(70px,110vh) rotate(500deg);opacity:0}}@media(max-width:520px){.garden-wrap{width:98vw;height:76vw;min-height:245px}.quote{max-width:360px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body><div class="glow"></div><audio id="bgMusic" src="song.mp3" autoplay loop preload="auto"></audio><button class="music-btn" id="musicToggle" type="button">♫ Play music</button><main><p class="eyebrow">A little wish, wrapped in sunshine</p><h1>For someone who makes<br><span>the world feel golden.</span></h1><p class="sub">Some feelings are better given like flowers.</p>
+<div class="garden-wrap" aria-label="Small garden with flowers growing naturally from soil">
+<svg class="garden" viewBox="0 0 500 390" role="img" aria-label="Colorful flowers growing from ordinary brown soil">
+<defs>
+  <linearGradient id="soil" x2="0" y2="1"><stop stop-color="#76502e"/><stop offset="1" stop-color="#342316"/></linearGradient>
+  <linearGradient id="stem" x2="1" y2="0"><stop stop-color="#426b36"/><stop offset="1" stop-color="#8a9b4a"/></linearGradient>
+  <radialGradient id="flowerPetal"><stop stop-color="#fff1b5"/><stop offset="1" stop-color="#e6a84b"/></radialGradient>
+  <g id="bloom">
+    <g fill="url(#flowerPetal)" stroke="#b77932" stroke-width="1.2">
+      <ellipse rx="11" ry="25" cy="-23"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(45)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(90)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(135)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(180)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(225)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(270)"/>
+      <ellipse rx="11" ry="25" cy="-23" transform="rotate(315)"/>
+    </g>
+    <circle r="10" fill="#9b6330"/>
+  </g>
+</defs>
+<!-- stems and leaves -->
+<g fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round">
+  <path d="M125 300 Q105 205 112 135"/><path d="M250 300 Q245 180 250 95"/>
+  <path d="M370 300 Q390 205 380 145"/><path d="M185 300 Q170 225 180 190"/>
+  <path d="M315 300 Q330 220 320 180"/>
+</g>
+<g fill="#718747" stroke="#344d2c" stroke-width="1.2">
+  <path d="M112 240Q65 205 53 230Q78 260 112 240Z"/><path d="M120 215Q155 185 168 205Q145 231 120 215Z"/>
+  <path d="M250 235Q205 198 192 222Q215 252 250 235Z"/><path d="M252 205Q290 170 306 193Q280 220 252 205Z"/>
+  <path d="M375 245Q420 208 435 232Q410 260 375 245Z"/><path d="M380 215Q345 180 330 202Q350 230 380 215Z"/>
+  <path d="M180 265Q145 240 135 258Q155 280 180 265Z"/><path d="M320 265Q350 235 363 255Q340 280 320 265Z"/>
+</g>
+<!-- flower heads -->
+<g class="growing-flower" style="--delay:0s" transform="translate(112 135) scale(.8)"><use href="#bloom"/></g>
+<g class="growing-flower" style="--delay:.35s" transform="translate(250 95) scale(1.05)"><use href="#bloom"/></g>
+<g class="growing-flower" style="--delay:.7s" transform="translate(380 145) scale(.85)"><use href="#bloom"/></g>
+<g class="growing-flower" style="--delay:1s" transform="translate(180 190) scale(.65)"><use href="#bloom"/></g>
+<g class="growing-flower" style="--delay:1.2s" transform="translate(320 180) scale(.7)"><use href="#bloom"/></g>
+<!-- natural soil bed -->
+<path d="M18 300 Q80 285 135 300 T250 298 T370 300 T482 296 L482 365 Q250 385 18 365Z" fill="url(#soil)" stroke="#a17a4d" stroke-width="2"/>
+<path d="M18 300 Q80 285 135 300 T250 298 T370 300 T482 296" fill="none" stroke="#b18a58" stroke-width="4" stroke-linecap="round"/>
+<g fill="#b18a58" opacity=".8"><ellipse cx="75" cy="326" rx="3" ry="2"/><ellipse cx="155" cy="344" rx="4" ry="2"/><ellipse cx="285" cy="322" rx="3" ry="2"/><ellipse cx="410" cy="342" rx="4" ry="2"/></g>
+</svg></div>
+<p class="quote">“Say yes to me…<br><em>I will give you wings to fly 🪽</em>”</p><p class="note">With all the warmth of a thousand little blooms</p><div class="actions"><button id="yes">Yes, with a smile ✨</button><button class="secondary" id="sunshine">Send a little sunshine</button></div><div class="response" id="response" aria-live="polite"></div></main><footer>made by manii🤍</footer>
+<script>const r=document.querySelector('#response');const music=document.querySelector('#bgMusic');const musicToggle=document.querySelector('#musicToggle');async function startMusic(){try{await music.play();musicToggle.textContent='♫ Music playing';}catch(e){musicToggle.textContent='♫ Tap to play music';}}music.addEventListener('playing',()=>musicToggle.textContent='♫ Music playing');music.addEventListener('pause',()=>musicToggle.textContent='♫ Play music');musicToggle.addEventListener('click',async()=>{if(music.paused){await startMusic();}else{music.pause();}});window.addEventListener('load',startMusic);document.addEventListener('pointerdown',()=>{if(music.paused)startMusic();},{once:true});function burst(n=16){for(let i=0;i<n;i++){let p=document.createElement('span');p.className='fall';p.textContent=Math.random()>.5?'✦':'❋';p.style.left=Math.random()*100+'vw';p.style.fontSize=10+Math.random()*13+'px';p.style.animationDuration=4+Math.random()*5+'s';document.body.append(p);setTimeout(()=>p.remove(),10000)}}document.querySelector('#yes').onclick=()=>{r.textContent='Then let’s make every little moment bloom. 🌼';r.classList.add('show');burst(25)};document.querySelector('#sunshine').onclick=()=>{r.textContent='A little sunshine, sent your way. ☀️';r.classList.add('show');burst(30)};setInterval(()=>burst(1),1800);</script></body></html>
