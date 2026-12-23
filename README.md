@@ -1,6 +1,6 @@
 # Wings to Fly 🪽
 
-A romantic, responsive single-page website with flowers growing naturally from ordinary soil, and looping background music.
+A romantic, responsive single-page website with flowers growing naturally from ordinary soil; the Yes button opens the Instagram chat for ys.akhiii and copies a suggested reply, and looping background music.
 
 ## Publish with GitHub Pages
 1. Create a new repository on GitHub.
